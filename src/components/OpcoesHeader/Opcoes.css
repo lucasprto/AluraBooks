@@ -1,0 +1,18 @@
+.opcoes { 
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.escolha {
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    padding: 0 15px; /* Aumentei um pouquinho o espaçamento para respirar */
+    cursor: pointer;
+    min-width: 120px;
+    font-family: sans-serif;
+}
